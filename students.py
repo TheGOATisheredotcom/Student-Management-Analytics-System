@@ -10,7 +10,9 @@ def add_student(students):
 
     try:    
         age = int(input("Age: "))
-
+        if age <= 5 or age >=19:
+            print("Invalid age for students. Please pick an age between 5 and 19.")
+            return False
     except ValueError:
         print("Age must be in numerical format, returning to menu...")
         return False
